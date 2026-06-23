@@ -1,0 +1,14 @@
+# Claude Code / ruflo local tooling — not part of the app, kept local only
+.claude/
+.claude-flow/
+/.mcp.json
+/CLAUDE.md
+
+# Environment / secrets (never commit)
+.env
+.env.*
+
+# Local scratch / junk
+/_ptest.txt
+/package-lock.json
+.DS_Store
