@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Sideline",
+    "slug": "sideline-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#070A09",
+    "splash": {
+      "backgroundColor": "#070A09",
+      "resizeMode": "contain"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#070A09" }
+    },
+    "web": { "bundler": "metro" }
+  }
+}
